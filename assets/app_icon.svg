@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7fa56f"/>
+      <stop offset="1" stop-color="#52774d"/>
+    </linearGradient>
+    <linearGradient id="basket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5d9a8"/>
+      <stop offset="1" stop-color="#d8ad6f"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="62" fill="url(#bg)"/>
+  <circle cx="196" cy="58" r="24" fill="#f7e6b5" opacity=".65"/>
+  <path d="M78 116c3-29 24-48 50-48s47 19 50 48" fill="none" stroke="#f9efdc" stroke-width="12" stroke-linecap="round"/>
+  <path d="M54 112h148l-14 88c-2 13-13 22-26 22H94c-13 0-24-9-26-22z" fill="url(#basket)" stroke="#b98245" stroke-width="8"/>
+  <path d="M84 126l8 78M128 126v82M172 126l-8 78" stroke="#c79658" stroke-width="7" stroke-linecap="round"/>
+  <path d="M92 96c15-8 25-20 31-36 7 17 6 30-3 43" fill="#8fbd79" stroke="#5d8b51" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M123 100c3-19 14-33 32-43-2 22-13 37-32 43z" fill="#a9cf8e" stroke="#5d8b51" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="158" cy="152" r="17" fill="#df7769"/>
+  <path d="M158 136c2-8 8-12 15-12-1 8-6 12-15 12z" fill="#78a367"/>
+  <circle cx="109" cy="172" r="14" fill="#e6b64f"/>
+  <path d="M109 158c1-7 6-11 13-11-1 7-5 11-13 11z" fill="#78a367"/>
+</svg>
