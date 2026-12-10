@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>星布谷地 · 食材与料理图鉴</title><link rel="stylesheet" href="style.css">
+<body><header><div><small>PETIT PLANET · INGREDIENT CODEX</small><h1>星布谷地 · 食材图鉴</h1><p id="stats"></p></div><button id="theme">切换主题</button><button id="export">导出库存</button><label class="button">导入库存<input id="import" type="file" accept="application/json" hidden></label></header>
+<section class="filters"><input id="search" placeholder="搜索材料、料理、原料…"><select id="quality"></select><select id="color"></select><select id="utensil"></select><button id="reset">重置筛选</button><p id="count"></p></section>
+<div class="layout"><aside><div class="tabs"><button data-mode="materials">材料</button><button data-mode="recipes">料理</button></div><nav id="nav"></nav></aside><main id="grid" aria-live="polite">正在加载本地图鉴…</main></div>
+<div id="tooltip" role="tooltip" hidden></div><footer id="detail" hidden></footer><p id="notice" role="status"></p><script type="module" src="app.js"></script></body></html>

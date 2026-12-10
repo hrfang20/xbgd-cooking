@@ -1,0 +1,1970 @@
+{
+  "input_ingredients": 482,
+  "base_materials": 266,
+  "unresolved_source_names": [],
+  "duplicate_base_names": [],
+  "base_kind_counts": {
+    "fish": 141,
+    "seafood": 79,
+    "crop": 18,
+    "flower": 15,
+    "wild": 5,
+    "mushroom": 4,
+    "special": 4
+  },
+  "primary_category_counts": {
+    "鱼": 141,
+    "海鲜": 79,
+    "鲜花": 15,
+    "水果": 11,
+    "蔬菜": 9,
+    "null": 4,
+    "菇类": 4,
+    "谷物": 3
+  },
+  "category_counts": {
+    "全部": 266,
+    "水果": 11,
+    "鲜花": 15,
+    "蔬菜": 9,
+    "谷物": 3,
+    "菇类": 4,
+    "鱼": 141,
+    "淡水鱼": 66,
+    "海鱼": 59,
+    "海鲜": 79,
+    "虾": 16,
+    "蟹": 24,
+    "龙虾": 14,
+    "贝类": 12,
+    "海胆": 5,
+    "其他": 4
+  },
+  "variant_count_distribution": {
+    "1": 234,
+    "9": 17,
+    "6": 7,
+    "7": 5,
+    "8": 2,
+    "2": 1
+  },
+  "materials_without_icon": [
+    "百日草",
+    "五色锦鲤",
+    "宝石镜鲤",
+    "白雾鲤",
+    "白草鱼",
+    "闪点鲳",
+    "宝石桃红巨鲳",
+    "黑雾巨鲳",
+    "鳡鱼",
+    "蓝刻齿雀鲷",
+    "宝石桃葵小丑鱼",
+    "黑雾小丑鱼",
+    "宝红钩吻鲑",
+    "桃鮨",
+    "宝石蓝星鮨",
+    "黑白雾鮨",
+    "环纹盖刺鱼",
+    "肉",
+    "蛋",
+    "奶",
+    "蕈菜"
+  ],
+  "materials_without_source_url": [
+    "百日草",
+    "杏鲍菇",
+    "五色锦鲤",
+    "宝石镜鲤",
+    "白雾鲤",
+    "白草鱼",
+    "闪点鲳",
+    "宝石桃红巨鲳",
+    "黑雾巨鲳",
+    "鳡鱼",
+    "蓝刻齿雀鲷",
+    "宝石桃葵小丑鱼",
+    "黑雾小丑鱼",
+    "宝红钩吻鲑",
+    "桃鮨",
+    "宝石蓝星鮨",
+    "黑白雾鮨",
+    "环纹盖刺鱼",
+    "肉",
+    "蛋",
+    "奶",
+    "蕈菜"
+  ],
+  "single_variant_materials": 234,
+  "rules_file": null,
+  "first_twenty": [
+    {
+      "name": "番茄",
+      "kind": "crop",
+      "primary_category": "蔬菜",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [
+        "红色",
+        "黄色",
+        "绿色"
+      ],
+      "icon": "ingredients/p458.png",
+      "variants": [
+        "瘦小番茄",
+        "番茄",
+        "奇异番茄",
+        "丰硕番茄",
+        "梦幻果王番茄",
+        "梦粉果王番茄",
+        "瑰黄果王番茄",
+        "春翠果王番茄",
+        "紫霓果王番茄"
+      ]
+    },
+    {
+      "name": "土豆",
+      "kind": "crop",
+      "primary_category": "蔬菜",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [
+        "红色",
+        "黄色",
+        "绿色"
+      ],
+      "icon": "ingredients/p452.png",
+      "variants": [
+        "瘦小土豆",
+        "土豆",
+        "奇异土豆",
+        "丰硕土豆",
+        "梦幻果王土豆",
+        "梦粉果王土豆",
+        "瑰黄果王土豆",
+        "春翠果王土豆",
+        "紫霓果王土豆"
+      ]
+    },
+    {
+      "name": "胡萝卜",
+      "kind": "crop",
+      "primary_category": "蔬菜",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [
+        "红色",
+        "黄色",
+        "绿色"
+      ],
+      "icon": "ingredients/p460.png",
+      "variants": [
+        "瘦小胡萝卜",
+        "胡萝卜",
+        "奇异胡萝卜",
+        "丰硕胡萝卜",
+        "梦幻果王胡萝卜",
+        "湖青果王胡萝卜",
+        "春翠果王胡萝卜",
+        "莲紫果王胡萝卜",
+        "黄雾果王胡萝卜"
+      ]
+    },
+    {
+      "name": "茄子",
+      "kind": "crop",
+      "primary_category": "蔬菜",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [
+        "红色",
+        "绿色"
+      ],
+      "icon": "ingredients/p461.png",
+      "variants": [
+        "瘦小茄子",
+        "茄子",
+        "奇异茄子",
+        "丰硕茄子",
+        "梦幻果王茄子",
+        "瑰黄果王茄子",
+        "湖青果王茄子",
+        "春翠果王茄子",
+        "炽阳果王茄子"
+      ]
+    },
+    {
+      "name": "辣椒",
+      "kind": "crop",
+      "primary_category": "蔬菜",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [
+        "红色",
+        "黄色",
+        "绿色"
+      ],
+      "icon": "ingredients/p465.png",
+      "variants": [
+        "瘦小辣椒",
+        "辣椒",
+        "奇异辣椒",
+        "丰硕辣椒",
+        "梦幻果王辣椒",
+        "莲紫果王辣椒",
+        "春翠果王辣椒",
+        "梦粉果王辣椒",
+        "蓝霜果王辣椒"
+      ]
+    },
+    {
+      "name": "黄瓜",
+      "kind": "crop",
+      "primary_category": "蔬菜",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [
+        "红色",
+        "黄色",
+        "绿色"
+      ],
+      "icon": "ingredients/p466.png",
+      "variants": [
+        "瘦小黄瓜",
+        "黄瓜",
+        "奇异黄瓜",
+        "丰硕黄瓜",
+        "梦幻果王黄瓜",
+        "晴蓝果王黄瓜",
+        "梦粉果王黄瓜",
+        "瑰黄果王黄瓜",
+        "炽阳果王黄瓜"
+      ]
+    },
+    {
+      "name": "卷心菜",
+      "kind": "crop",
+      "primary_category": "蔬菜",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [
+        "红色",
+        "黄色",
+        "绿色"
+      ],
+      "icon": "ingredients/p451.png",
+      "variants": [
+        "瘦小卷心菜",
+        "卷心菜",
+        "奇异卷心菜",
+        "丰硕卷心菜",
+        "梦幻果王卷心菜",
+        "梦粉果王卷心菜",
+        "瑰黄果王卷心菜",
+        "晴蓝果王卷心菜",
+        "黄雾果王卷心菜"
+      ]
+    },
+    {
+      "name": "大蒜",
+      "kind": "crop",
+      "primary_category": "蔬菜",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [
+        "黄色",
+        "绿色"
+      ],
+      "icon": "ingredients/p453.png",
+      "variants": [
+        "瘦小大蒜",
+        "大蒜",
+        "奇异大蒜",
+        "丰硕大蒜",
+        "梦幻果王大蒜",
+        "春翠果王大蒜",
+        "湖青果王大蒜",
+        "莲紫果王大蒜",
+        "黄雾果王大蒜"
+      ]
+    },
+    {
+      "name": "竹笋",
+      "kind": "crop",
+      "primary_category": "蔬菜",
+      "count": 1,
+      "qualities": [
+        "normal"
+      ],
+      "colors": [
+        "绿色"
+      ],
+      "icon": "ingredients/30268.webp",
+      "variants": [
+        "竹笋"
+      ]
+    },
+    {
+      "name": "甜瓜",
+      "kind": "crop",
+      "primary_category": "水果",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [
+        "红色",
+        "黄色",
+        "绿色",
+        "蓝色"
+      ],
+      "icon": "ingredients/p457.png",
+      "variants": [
+        "瘦小甜瓜",
+        "甜瓜",
+        "奇异甜瓜",
+        "丰硕甜瓜",
+        "梦幻果王甜瓜",
+        "梦粉果王甜瓜",
+        "湖青果王甜瓜",
+        "莲紫果王甜瓜",
+        "蓝霜果王甜瓜"
+      ]
+    },
+    {
+      "name": "草莓",
+      "kind": "crop",
+      "primary_category": "水果",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [
+        "红色",
+        "黄色",
+        "蓝色"
+      ],
+      "icon": "ingredients/p462.png",
+      "variants": [
+        "瘦小草莓",
+        "草莓",
+        "奇异草莓",
+        "丰硕草莓",
+        "梦幻果王草莓",
+        "瑰黄果王草莓",
+        "晴蓝果王草莓",
+        "莲紫果王草莓",
+        "蓝霜果王草莓"
+      ]
+    },
+    {
+      "name": "蓝莓",
+      "kind": "crop",
+      "primary_category": "水果",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [
+        "红色",
+        "黄色",
+        "绿色",
+        "蓝色"
+      ],
+      "icon": "ingredients/p464.png",
+      "variants": [
+        "瘦小蓝莓",
+        "蓝莓",
+        "奇异蓝莓",
+        "丰硕蓝莓",
+        "梦幻果王蓝莓",
+        "湖青果王蓝莓",
+        "瑰黄果王蓝莓",
+        "莲紫果王蓝莓",
+        "翠雨果王蓝莓"
+      ]
+    },
+    {
+      "name": "菠萝",
+      "kind": "crop",
+      "primary_category": "水果",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [
+        "红色",
+        "黄色",
+        "绿色",
+        "蓝色"
+      ],
+      "icon": "ingredients/p463.png",
+      "variants": [
+        "瘦小菠萝",
+        "菠萝",
+        "奇异菠萝",
+        "丰硕菠萝",
+        "梦幻果王菠萝",
+        "梦粉果王菠萝",
+        "晴蓝果王菠萝",
+        "春翠果王菠萝",
+        "翠雨果王菠萝"
+      ]
+    },
+    {
+      "name": "百香果",
+      "kind": "crop",
+      "primary_category": "水果",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [
+        "红色",
+        "黄色",
+        "绿色",
+        "蓝色"
+      ],
+      "icon": "ingredients/p459.png",
+      "variants": [
+        "瘦小百香果",
+        "百香果",
+        "奇异百香果",
+        "丰硕百香果",
+        "梦幻果王百香果",
+        "梦粉果王百香果",
+        "春翠果王百香果",
+        "晴蓝果王百香果",
+        "翠雨果王百香果"
+      ]
+    },
+    {
+      "name": "火龙果",
+      "kind": "crop",
+      "primary_category": "水果",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [
+        "红色",
+        "黄色",
+        "绿色",
+        "蓝色"
+      ],
+      "icon": "ingredients/p455.png",
+      "variants": [
+        "瘦小火龙果",
+        "火龙果",
+        "奇异火龙果",
+        "丰硕火龙果",
+        "梦幻果王火龙果",
+        "莲紫果王火龙果",
+        "晴蓝果王火龙果",
+        "春翠果王火龙果",
+        "紫霓果王火龙果"
+      ]
+    },
+    {
+      "name": "小麦",
+      "kind": "crop",
+      "primary_category": "谷物",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [],
+      "icon": "ingredients/p424.png",
+      "variants": [
+        "瘦小小麦",
+        "小麦",
+        "奇异小麦",
+        "丰硕小麦",
+        "梦幻果王小麦",
+        "湖青果王小麦",
+        "梦粉果王小麦",
+        "春翠果王小麦",
+        "青云果王小麦"
+      ]
+    },
+    {
+      "name": "水稻",
+      "kind": "crop",
+      "primary_category": "谷物",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [],
+      "icon": "ingredients/p454.png",
+      "variants": [
+        "瘦小水稻",
+        "水稻",
+        "奇异水稻",
+        "丰硕水稻",
+        "梦幻果王水稻",
+        "莲紫果王水稻",
+        "梦粉果王水稻",
+        "春翠果王水稻",
+        "青云果王水稻"
+      ]
+    },
+    {
+      "name": "玉米",
+      "kind": "crop",
+      "primary_category": "谷物",
+      "count": 9,
+      "qualities": [
+        "normal",
+        "purple",
+        "gold"
+      ],
+      "colors": [],
+      "icon": "ingredients/p456.png",
+      "variants": [
+        "瘦小玉米",
+        "玉米",
+        "奇异玉米",
+        "丰硕玉米",
+        "梦幻果王玉米",
+        "莲紫果王玉米",
+        "晴蓝果王玉米",
+        "春翠果王玉米",
+        "青云果王玉米"
+      ]
+    },
+    {
+      "name": "苹果",
+      "kind": "wild",
+      "primary_category": "水果",
+      "count": 1,
+      "qualities": [
+        "normal"
+      ],
+      "colors": [
+        "红色"
+      ],
+      "icon": "ingredients/apple.webp",
+      "variants": [
+        "苹果"
+      ]
+    },
+    {
+      "name": "李子",
+      "kind": "wild",
+      "primary_category": "水果",
+      "count": 1,
+      "qualities": [
+        "normal"
+      ],
+      "colors": [],
+      "icon": "ingredients/30169.webp",
+      "variants": [
+        "李子"
+      ]
+    }
+  ],
+  "html": {
+    "section_counts": {
+      "sec-color": 7,
+      "sec-kind": 15,
+      "sec-crop": 16,
+      "sec-gold": 27,
+      "sec-purple": 29
+    },
+    "card_checks": [
+      {
+        "section": "sec-color",
+        "card_id": "g-紅色水果",
+        "card_name": "紅色水果",
+        "declared_count": 17,
+        "data_count": 17,
+        "li_count": 17,
+        "ok": true
+      },
+      {
+        "section": "sec-color",
+        "card_id": "g-黃色水果",
+        "card_name": "黃色水果",
+        "declared_count": 16,
+        "data_count": 16,
+        "li_count": 16,
+        "ok": true
+      },
+      {
+        "section": "sec-color",
+        "card_id": "g-綠色水果",
+        "card_name": "綠色水果",
+        "declared_count": 13,
+        "data_count": 13,
+        "li_count": 13,
+        "ok": true
+      },
+      {
+        "section": "sec-color",
+        "card_id": "g-藍色水果",
+        "card_name": "藍色水果",
+        "declared_count": 8,
+        "data_count": 8,
+        "li_count": 8,
+        "ok": true
+      },
+      {
+        "section": "sec-color",
+        "card_id": "g-紅色蔬菜",
+        "card_name": "紅色蔬菜",
+        "declared_count": 20,
+        "data_count": 20,
+        "li_count": 20,
+        "ok": true
+      },
+      {
+        "section": "sec-color",
+        "card_id": "g-黃色蔬菜",
+        "card_name": "黃色蔬菜",
+        "declared_count": 19,
+        "data_count": 19,
+        "li_count": 19,
+        "ok": true
+      },
+      {
+        "section": "sec-color",
+        "card_id": "g-綠色蔬菜",
+        "card_name": "綠色蔬菜",
+        "declared_count": 17,
+        "data_count": 17,
+        "li_count": 17,
+        "ok": true
+      },
+      {
+        "section": "sec-kind",
+        "card_id": "g-水果",
+        "card_name": "水果",
+        "declared_count": 59,
+        "data_count": 59,
+        "li_count": 59,
+        "ok": true
+      },
+      {
+        "section": "sec-kind",
+        "card_id": "g-水果/鮮花",
+        "card_name": "水果 / 鮮花",
+        "declared_count": 154,
+        "data_count": 154,
+        "li_count": 154,
+        "ok": true
+      },
+      {
+        "section": "sec-kind",
+        "card_id": "g-鮮花",
+        "card_name": "鮮花",
+        "declared_count": 95,
+        "data_count": 95,
+        "li_count": 95,
+        "ok": true
+      },
+      {
+        "section": "sec-kind",
+        "card_id": "g-蔬菜",
+        "card_name": "蔬菜",
+        "declared_count": 73,
+        "data_count": 73,
+        "li_count": 73,
+        "ok": true
+      },
+      {
+        "section": "sec-kind",
+        "card_id": "g-穀物",
+        "card_name": "穀物",
+        "declared_count": 27,
+        "data_count": 27,
+        "li_count": 27,
+        "ok": true
+      },
+      {
+        "section": "sec-kind",
+        "card_id": "g-菇類",
+        "card_name": "菇類",
+        "declared_count": 4,
+        "data_count": 4,
+        "li_count": 4,
+        "ok": true
+      },
+      {
+        "section": "sec-kind",
+        "card_id": "g-魚",
+        "card_name": "魚",
+        "declared_count": 141,
+        "data_count": 141,
+        "li_count": 141,
+        "ok": true
+      },
+      {
+        "section": "sec-kind",
+        "card_id": "g-淡水魚",
+        "card_name": "淡水魚",
+        "declared_count": 66,
+        "data_count": 66,
+        "li_count": 66,
+        "ok": true
+      },
+      {
+        "section": "sec-kind",
+        "card_id": "g-海魚",
+        "card_name": "海魚",
+        "declared_count": 59,
+        "data_count": 59,
+        "li_count": 59,
+        "ok": true
+      },
+      {
+        "section": "sec-kind",
+        "card_id": "g-海鮮",
+        "card_name": "海鮮",
+        "declared_count": 79,
+        "data_count": 79,
+        "li_count": 79,
+        "ok": true
+      },
+      {
+        "section": "sec-kind",
+        "card_id": "g-蝦",
+        "card_name": "蝦",
+        "declared_count": 16,
+        "data_count": 16,
+        "li_count": 16,
+        "ok": true
+      },
+      {
+        "section": "sec-kind",
+        "card_id": "g-蟹",
+        "card_name": "蟹",
+        "declared_count": 24,
+        "data_count": 24,
+        "li_count": 24,
+        "ok": true
+      },
+      {
+        "section": "sec-kind",
+        "card_id": "g-龍蝦",
+        "card_name": "龍蝦",
+        "declared_count": 14,
+        "data_count": 14,
+        "li_count": 14,
+        "ok": true
+      },
+      {
+        "section": "sec-kind",
+        "card_id": "g-貝類",
+        "card_name": "貝類",
+        "declared_count": 12,
+        "data_count": 12,
+        "li_count": 12,
+        "ok": true
+      },
+      {
+        "section": "sec-kind",
+        "card_id": "g-海膽",
+        "card_name": "海膽",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-大蒜",
+        "card_name": "大蒜",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-小麥",
+        "card_name": "小麥",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-小黃瓜",
+        "card_name": "小黃瓜",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-火龍果",
+        "card_name": "火龍果",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-玉米",
+        "card_name": "玉米",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-胡蘿蔔",
+        "card_name": "胡蘿蔔",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-茄子",
+        "card_name": "茄子",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-草莓",
+        "card_name": "草莓",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-馬鈴薯",
+        "card_name": "馬鈴薯",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-高麗菜",
+        "card_name": "高麗菜",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-甜瓜",
+        "card_name": "甜瓜",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-番茄",
+        "card_name": "番茄",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-辣椒",
+        "card_name": "辣椒",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-鳳梨",
+        "card_name": "鳳梨",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-稻米",
+        "card_name": "稻米",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-crop",
+        "card_id": "g-藍莓",
+        "card_name": "藍莓",
+        "declared_count": 9,
+        "data_count": 9,
+        "li_count": 9,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色水果",
+        "card_name": "金色特等品質水果",
+        "declared_count": 30,
+        "data_count": 30,
+        "li_count": 30,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色蔬菜",
+        "card_name": "金色特等品質蔬菜",
+        "declared_count": 40,
+        "data_count": 40,
+        "li_count": 40,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色魚",
+        "card_name": "金色特等品質魚",
+        "declared_count": 32,
+        "data_count": 32,
+        "li_count": 32,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色淡水魚",
+        "card_name": "金色特等品質淡水魚",
+        "declared_count": 17,
+        "data_count": 17,
+        "li_count": 17,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色海魚",
+        "card_name": "金色特等品質海魚",
+        "declared_count": 15,
+        "data_count": 15,
+        "li_count": 15,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色蝦",
+        "card_name": "金色特等品質蝦",
+        "declared_count": 3,
+        "data_count": 3,
+        "li_count": 3,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色蟹",
+        "card_name": "金色特等品質蟹",
+        "declared_count": 4,
+        "data_count": 4,
+        "li_count": 4,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色龍蝦",
+        "card_name": "金色特等品質龍蝦",
+        "declared_count": 8,
+        "data_count": 8,
+        "li_count": 8,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色貝類",
+        "card_name": "金色特等品質貝類",
+        "declared_count": 4,
+        "data_count": 4,
+        "li_count": 4,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色海膽",
+        "card_name": "金色特等品質海膽",
+        "declared_count": 1,
+        "data_count": 1,
+        "li_count": 1,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色大蒜",
+        "card_name": "金色特等品質大蒜",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色小麥",
+        "card_name": "金色特等品質小麥",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色火龍果",
+        "card_name": "金色特等品質火龍果",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色玉米",
+        "card_name": "金色特等品質玉米",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色百香果",
+        "card_name": "金色特等品質百香果",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色胡蘿蔔",
+        "card_name": "金色特等品質胡蘿蔔",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色茄子",
+        "card_name": "金色特等品質茄子",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色草莓",
+        "card_name": "金色特等品質草莓",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色馬鈴薯",
+        "card_name": "金色特等品質馬鈴薯",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色高麗菜",
+        "card_name": "金色特等品質高麗菜",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色甜瓜",
+        "card_name": "金色特等品質甜瓜",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色番茄",
+        "card_name": "金色特等品質番茄",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色黃瓜",
+        "card_name": "金色特等品質黃瓜",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色辣椒",
+        "card_name": "金色特等品質辣椒",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色鳳梨",
+        "card_name": "金色特等品質鳳梨",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色稻米",
+        "card_name": "金色特等品質稻米",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-gold",
+        "card_id": "g-金色藍莓",
+        "card_name": "金色特等品質藍莓",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色水果",
+        "card_name": "紫色稀有品質水果",
+        "declared_count": 12,
+        "data_count": 12,
+        "li_count": 12,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色鮮花",
+        "card_name": "紫色稀有品質鮮花",
+        "declared_count": 16,
+        "data_count": 16,
+        "li_count": 16,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色蔬菜",
+        "card_name": "紫色稀有品質蔬菜",
+        "declared_count": 16,
+        "data_count": 16,
+        "li_count": 16,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色穀物",
+        "card_name": "紫色稀有品質穀物",
+        "declared_count": 6,
+        "data_count": 6,
+        "li_count": 6,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色魚",
+        "card_name": "紫色稀有品質魚",
+        "declared_count": 63,
+        "data_count": 63,
+        "li_count": 63,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色淡水魚",
+        "card_name": "紫色稀有品質淡水魚",
+        "declared_count": 34,
+        "data_count": 34,
+        "li_count": 34,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色海魚",
+        "card_name": "紫色稀有品質海魚",
+        "declared_count": 29,
+        "data_count": 29,
+        "li_count": 29,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色海鮮",
+        "card_name": "紫色稀有品質海鮮",
+        "declared_count": 38,
+        "data_count": 38,
+        "li_count": 38,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色蝦",
+        "card_name": "紫色稀有品質蝦",
+        "declared_count": 10,
+        "data_count": 10,
+        "li_count": 10,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色蟹",
+        "card_name": "紫色稀有品質蟹",
+        "declared_count": 13,
+        "data_count": 13,
+        "li_count": 13,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色龍蝦",
+        "card_name": "紫色稀有品質龍蝦",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色貝類",
+        "card_name": "紫色稀有品質貝類",
+        "declared_count": 5,
+        "data_count": 5,
+        "li_count": 5,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色海膽",
+        "card_name": "紫色稀有品質海膽",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色大蒜",
+        "card_name": "紫色稀有品質大蒜",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色小麥",
+        "card_name": "紫色稀有品質小麥",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色火龍果",
+        "card_name": "紫色稀有品質火龍果",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色玉米",
+        "card_name": "紫色稀有品質玉米",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色胡蘿蔔",
+        "card_name": "紫色稀有品質胡蘿蔔",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色茄子",
+        "card_name": "紫色稀有品質茄子",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色草莓",
+        "card_name": "紫色稀有品質草莓",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色馬鈴薯",
+        "card_name": "紫色稀有品質馬鈴薯",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色高麗菜",
+        "card_name": "紫色稀有品質高麗菜",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色甜瓜",
+        "card_name": "紫色稀有品質甜瓜",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色番茄",
+        "card_name": "紫色稀有品質番茄",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色黃瓜",
+        "card_name": "紫色稀有品質黃瓜",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色辣椒",
+        "card_name": "紫色稀有品質辣椒",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色鳳梨",
+        "card_name": "紫色稀有品質鳳梨",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色稻米",
+        "card_name": "紫色稀有品質稻米",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      },
+      {
+        "section": "sec-purple",
+        "card_id": "g-紫色藍莓",
+        "card_name": "紫色稀有品質藍莓",
+        "declared_count": 2,
+        "data_count": 2,
+        "li_count": 2,
+        "ok": true
+      }
+    ],
+    "parsed_unique_names": 478,
+    "kind_sections": [
+      "sec-color",
+      "sec-kind",
+      "sec-crop",
+      "sec-gold",
+      "sec-purple"
+    ],
+    "duplicate_names": []
+  },
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "raw_ingredients": 482,
+    "assigned_variants": 482,
+    "unique_assigned_variants": 482,
+    "base_materials": 266,
+    "single_variant_materials": 234,
+    "multi_variant_materials": 32,
+    "largest_groups": [
+      {
+        "name": "番茄",
+        "count": 9
+      },
+      {
+        "name": "土豆",
+        "count": 9
+      },
+      {
+        "name": "胡萝卜",
+        "count": 9
+      },
+      {
+        "name": "茄子",
+        "count": 9
+      },
+      {
+        "name": "辣椒",
+        "count": 9
+      },
+      {
+        "name": "黄瓜",
+        "count": 9
+      },
+      {
+        "name": "卷心菜",
+        "count": 9
+      },
+      {
+        "name": "大蒜",
+        "count": 9
+      },
+      {
+        "name": "甜瓜",
+        "count": 9
+      },
+      {
+        "name": "草莓",
+        "count": 9
+      }
+    ],
+    "missing_icon_files": [],
+    "materials_without_icon": [
+      "百日草",
+      "五色锦鲤",
+      "宝石镜鲤",
+      "白雾鲤",
+      "白草鱼",
+      "闪点鲳",
+      "宝石桃红巨鲳",
+      "黑雾巨鲳",
+      "鳡鱼",
+      "蓝刻齿雀鲷",
+      "宝石桃葵小丑鱼",
+      "黑雾小丑鱼",
+      "宝红钩吻鲑",
+      "桃鮨",
+      "宝石蓝星鮨",
+      "黑白雾鮨",
+      "环纹盖刺鱼",
+      "肉",
+      "蛋",
+      "奶",
+      "蕈菜"
+    ],
+    "materials_without_source_url": [
+      "百日草",
+      "杏鲍菇",
+      "五色锦鲤",
+      "宝石镜鲤",
+      "白雾鲤",
+      "白草鱼",
+      "闪点鲳",
+      "宝石桃红巨鲳",
+      "黑雾巨鲳",
+      "鳡鱼",
+      "蓝刻齿雀鲷",
+      "宝石桃葵小丑鱼",
+      "黑雾小丑鱼",
+      "宝红钩吻鲑",
+      "桃鮨",
+      "宝石蓝星鮨",
+      "黑白雾鮨",
+      "环纹盖刺鱼",
+      "肉",
+      "蛋",
+      "奶",
+      "蕈菜"
+    ],
+    "category_primary_total": 24,
+    "html_parsed_names": 482,
+    "raw_names_not_in_html": []
+  },
+  "official_names": {
+    "source": "official_names.json",
+    "counts": {
+      "plant": 202,
+      "flowers": 93,
+      "fish": 149,
+      "coast": 85,
+      "base_names": 266,
+      "variant_names": 482,
+      "manual_term_mappings": 53,
+      "derived_names": 69,
+      "unmatched": 25
+    },
+    "unmatched": [
+      {
+        "stage": "flower",
+        "source": "橙百日草",
+        "fallback": "橙百日草",
+        "reason": "花卉图鉴无对应花色变体"
+      },
+      {
+        "stage": "flower",
+        "source": "白百日草",
+        "fallback": "白百日草",
+        "reason": "花卉图鉴无对应花色变体"
+      },
+      {
+        "stage": "mushroom",
+        "source": "杏鮑菇",
+        "fallback": "杏鲍菇",
+        "reason": "植物页无对应蘑菇条目"
+      },
+      {
+        "stage": "fish",
+        "source": "黑鰭澳小鱂",
+        "fallback": "黑鳍澳小鳉",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "奇力魚",
+        "fallback": "奇力鱼",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "褐鱒",
+        "fallback": "褐鳟",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "金線魚",
+        "fallback": "金线鱼",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "五色錦鯉",
+        "fallback": "五色锦鲤",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "寶石鏡鯉",
+        "fallback": "宝石镜鲤",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "白霧鯉",
+        "fallback": "白雾鲤",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "白草魚",
+        "fallback": "白草鱼",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "閃點鯧",
+        "fallback": "闪点鲳",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "寶石桃紅巨鯧",
+        "fallback": "宝石桃红巨鲳",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "黑霧巨鯧",
+        "fallback": "黑雾巨鲳",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "鱤魚",
+        "fallback": "鳡鱼",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "藍刻齒雀鯛",
+        "fallback": "蓝刻齿雀鲷",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "寶石桃葵小丑魚",
+        "fallback": "宝石桃葵小丑鱼",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "黑霧小丑魚",
+        "fallback": "黑雾小丑鱼",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "寶紅鉤吻鮭",
+        "fallback": "宝红钩吻鲑",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "桃鮨",
+        "fallback": "桃鮨",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "寶石藍星鮨",
+        "fallback": "宝石蓝星鮨",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "黑白霧鮨",
+        "fallback": "黑白雾鮨",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "fish",
+        "source": "環紋蓋刺魚",
+        "fallback": "环纹盖刺鱼",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "seafood",
+        "source": "藍蟹",
+        "fallback": "蓝蟹",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      },
+      {
+        "stage": "seafood",
+        "source": "磯沙蠶",
+        "fallback": "矶沙蚕",
+        "reason": "Wiki 鱼/海岸图鉴无对应标题"
+      }
+    ],
+    "manual_term_mappings": {
+      "大肚魚": {
+        "official": "食蚊鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "玫瑰斑馬魚": {
+        "official": "玫瑰鿕",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "唐魚": {
+        "official": "白云金丝鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "紅鉤吻鮭": {
+        "official": "红鲑",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "吳郭魚": {
+        "official": "罗非鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "倒刺䰾": {
+        "official": "青竹鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "食人魚": {
+        "official": "水虎鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "日光燈魚": {
+        "official": "红绿灯鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "黑雷龍魚": {
+        "official": "暗雷龙",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "草繩恐龍": {
+        "official": "草绳恐龙鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "蛇魚": {
+        "official": "蛇仔鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "暗紋多紀魨": {
+        "official": "暗纹东方鲀",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "閃光銀板魚": {
+        "official": "闪光银板",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "薄荷炫彩燈": {
+        "official": "薄荷炫彩灯鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "烏鱧": {
+        "official": "黑鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "刻齒雀鯛": {
+        "official": "金翅雀鲷",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "舒氏豬齒魚": {
+        "official": "青衣鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "白鯧": {
+        "official": "银鲳",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "擬刺尾鯛": {
+        "official": "蓝刺尾鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "三帶圓雀鯛": {
+        "official": "宅泥鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "月魚": {
+        "official": "月亮鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "松球魚": {
+        "official": "松毬鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "荷包魚": {
+        "official": "蓝带荷包鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "藍點鸚哥魚": {
+        "official": "青点鹦嘴鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "藍倒吊": {
+        "official": "蓝唐王鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "黃金蝶": {
+        "official": "黄金蝶鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "黃鰭鮪": {
+        "official": "黄鳍金枪鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "虹彩鸚哥魚": {
+        "official": "虹彩鹦嘴鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "虱目魚": {
+        "official": "遮目鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "雙帶狐鯛": {
+        "official": "双带狐狸鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "南方黑鮪": {
+        "official": "蓝鳍金枪鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "大齒斑鮃": {
+        "official": "大牙斑鲆",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "小鱗犬牙南極魚": {
+        "official": "小鳞犬牙鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "草海龍": {
+        "official": "海草龙鱼",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "黃鰭棘鯛": {
+        "official": "黄脚立",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "翻車魚": {
+        "official": "翻车鲀",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "角鱗魨": {
+        "official": "角扳机鲀",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "黑鮪魚": {
+        "official": "黑鲔",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "清潔蝦": {
+        "official": "医生虾",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "雞心蛤": {
+        "official": "心鸟蛤",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "高腰海膽": {
+        "official": "蓝礼服海胆",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "蝦蛄": {
+        "official": "皮皮虾",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "盲眼多螯蝦": {
+        "official": "密刺盲龙虾",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "深海梯形蟹": {
+        "official": "深海珊瑚蟹",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "頑強黎明蟹": {
+        "official": "胜利黎明蟹",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "溝紋纖毛寄居蟹": {
+        "official": "红纹寄居蟹",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "鋸緣青蟹": {
+        "official": "青蟹",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "紫色海扇蛤": {
+        "official": "紫海扇蛤",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "斑馬蝦蛄": {
+        "official": "斑马螳螂虾",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "扁長細螯寄居蟹": {
+        "official": "扁趾寄居蟹",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "九孔": {
+        "official": "盘鲍",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "椰子渦螺": {
+        "official": "椰子螺",
+        "note": "繁中/旧译名 → 官方通称"
+      },
+      "海鳳梨": {
+        "official": "海菠萝",
+        "note": "繁中/旧译名 → 官方通称"
+      }
+    },
+    "derived_names_count": 69
+  },
+  "icon_copy": {
+    "copied": 459,
+    "missing": [],
+    "target": "assets\\ingredients"
+  }
+}

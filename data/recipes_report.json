@@ -1,0 +1,995 @@
+{
+ "generated_at": "2026-12-10T09:49:40Z",
+ "counts": {
+  "recipes": 156,
+  "special": 20,
+  "slots": 411,
+  "categories": {
+   "简单菜谱": 53,
+   "招牌菜谱": 43,
+   "宴客菜谱": 31,
+   "秘制菜谱": 15,
+   "生日菜谱": 3,
+   "奇迹盛宴": 8,
+   "神秘菜谱": 3
+  },
+  "types": {
+   "主食": 37,
+   "汤羹": 14,
+   "炖菜": 15,
+   "炒菜": 10,
+   "烧烤": 15,
+   "炸物": 7,
+   "甜点": 27,
+   "饮品": 28,
+   "神秘菜肴": 3
+  },
+  "qualities": {
+   "普通": 58,
+   "稀有": 61,
+   "珍贵": 37
+  },
+  "utensils": {
+   "煮锅": 79,
+   "烤箱": 45,
+   "榨汁机": 24,
+   "通用": 8
+  }
+ },
+ "dish_images": {
+  "page_entries": 165,
+  "matched": 156,
+  "unmatched": [],
+  "matches": [
+   {
+    "recipe": "乡蔬小麦面",
+    "page_name": "乡蔬小麦面",
+    "icon": "dishes/d513.png"
+   },
+   {
+    "recipe": "乡野粥",
+    "page_name": "乡村风味粥",
+    "icon": "dishes/d481.png"
+   },
+   {
+    "recipe": "天然沙拉",
+    "page_name": "天然沙拉",
+    "icon": "dishes/d2405.png"
+   },
+   {
+    "recipe": "拾贝粥",
+    "page_name": "拾贝粥",
+    "icon": "dishes/d485.png"
+   },
+   {
+    "recipe": "暖暖阳汤面",
+    "page_name": "暖暖阳汤面",
+    "icon": "dishes/d535.png"
+   },
+   {
+    "recipe": "海鲜粥",
+    "page_name": "海鲜粥",
+    "icon": "dishes/d497.png"
+   },
+   {
+    "recipe": "谷物粥",
+    "page_name": "谷物粥",
+    "icon": "dishes/d502.png"
+   },
+   {
+    "recipe": "鱼香焗饭",
+    "page_name": "鱼香焗饭",
+    "icon": "dishes/d594.png"
+   },
+   {
+    "recipe": "时鱼汤",
+    "page_name": "时鱼汤",
+    "icon": "dishes/d487.png"
+   },
+   {
+    "recipe": "海胆龙虾汤",
+    "page_name": "海胆龙虾汤",
+    "icon": "dishes/d553.png"
+   },
+   {
+    "recipe": "番茄龙虾汤",
+    "page_name": "番茄龙虾汤",
+    "icon": "dishes/d507.png"
+   },
+   {
+    "recipe": "肉饼蒸蛋",
+    "page_name": "肉饼蒸蛋",
+    "icon": "dishes/d2441.png"
+   },
+   {
+    "recipe": "菌菇汤",
+    "page_name": "菌菇汤",
+    "icon": "dishes/d581.png"
+   },
+   {
+    "recipe": "菌菇鲜鱼羹",
+    "page_name": "菌菇鲜鱼羹",
+    "icon": "dishes/d505.png"
+   },
+   {
+    "recipe": "靓仔鱼虾汤",
+    "page_name": "靓仔鱼虾汤",
+    "icon": "dishes/d501.png"
+   },
+   {
+    "recipe": "家常什锦砂锅",
+    "page_name": "家常什锦砂锅",
+    "icon": "dishes/d529.png"
+   },
+   {
+    "recipe": "蒸海鲜",
+    "page_name": "蒸海鲜",
+    "icon": "dishes/d504.png"
+   },
+   {
+    "recipe": "汤汁番茄鱼",
+    "page_name": "汤汁番茄鱼",
+    "icon": "dishes/d496.png"
+   },
+   {
+    "recipe": "炒蟹贝",
+    "page_name": "炒蟹贝",
+    "icon": "dishes/d510.png"
+   },
+   {
+    "recipe": "炒鲜蔬",
+    "page_name": "炒鲜蔬",
+    "icon": "dishes/d509.png"
+   },
+   {
+    "recipe": "鲜果叻沙海鲜",
+    "page_name": "鲜果叻沙海鲜",
+    "icon": "dishes/d2451.png"
+   },
+   {
+    "recipe": "家常什锦烧烤",
+    "page_name": "家常什锦烧烤",
+    "icon": "dishes/d528.png"
+   },
+   {
+    "recipe": "炽汁多果烤串",
+    "page_name": "炽汁多果串烧",
+    "icon": "dishes/d558.png"
+   },
+   {
+    "recipe": "菠香煨鱼串",
+    "page_name": "菠香煨鱼串",
+    "icon": "dishes/d2447.png"
+   },
+   {
+    "recipe": "蔬风烤鱼",
+    "page_name": "蔬食风烤鱼",
+    "icon": "dishes/d585.png"
+   },
+   {
+    "recipe": "番茄烤薯饼",
+    "page_name": "番茄烤薯饼",
+    "icon": "dishes/d2434.png"
+   },
+   {
+    "recipe": "烤米布丁",
+    "page_name": "烤米布丁",
+    "icon": "dishes/d559.png"
+   },
+   {
+    "recipe": "麦烘蛋糕",
+    "page_name": "麦烘蛋糕",
+    "icon": "dishes/d596.png"
+   },
+   {
+    "recipe": "和煦花果茶",
+    "page_name": "和煦花果茶",
+    "icon": "dishes/d483.png"
+   },
+   {
+    "recipe": "家常什锦饮",
+    "page_name": "家常什锦饮品",
+    "icon": "dishes/d530.png"
+   },
+   {
+    "recipe": "恬恬米果酿",
+    "page_name": "恬恬米果酿",
+    "icon": "dishes/d2409.png"
+   },
+   {
+    "recipe": "烈火菠萝",
+    "page_name": "烈火萝萝",
+    "icon": "dishes/d2432.png"
+   },
+   {
+    "recipe": "甘蔬米酿",
+    "page_name": "甘蔬米酪",
+    "icon": "dishes/d567.png"
+   },
+   {
+    "recipe": "绚烂果汁",
+    "page_name": "绚烂果汁",
+    "icon": "dishes/d575.png"
+   },
+   {
+    "recipe": "花果罐罐奶",
+    "page_name": "花果罐罐奶",
+    "icon": "dishes/d2442.png"
+   },
+   {
+    "recipe": "青蔬果汁",
+    "page_name": "青蔬果汁",
+    "icon": "dishes/d591.png"
+   },
+   {
+    "recipe": "馥郁瓜果茶",
+    "page_name": "馥郁瓜果茶",
+    "icon": "dishes/d500.png"
+   },
+   {
+    "recipe": "沁凉水果面",
+    "page_name": "沁凉水果面",
+    "icon": "dishes/d550.png"
+   },
+   {
+    "recipe": "海烩焗饭",
+    "page_name": "海烩焗饭",
+    "icon": "dishes/d552.png"
+   },
+   {
+    "recipe": "海鲜大铺面",
+    "page_name": "综合海鲜面",
+    "icon": "dishes/d554.png"
+   },
+   {
+    "recipe": "菠萝烩饭",
+    "page_name": "凤梨烩饭",
+    "icon": "dishes/d2446.png"
+   },
+   {
+    "recipe": "蔬山土豆泥",
+    "page_name": "蔬山马铃薯泥",
+    "icon": "dishes/d2449.png"
+   },
+   {
+    "recipe": "四时蔬果汤",
+    "page_name": "四季蔬果汤",
+    "icon": "dishes/d517.png"
+   },
+   {
+    "recipe": "果香鱼壶",
+    "page_name": "果香鱼壶",
+    "icon": "dishes/d490.png"
+   },
+   {
+    "recipe": "珍稀什锦砂锅",
+    "page_name": "珍稀什锦砂锅",
+    "icon": "dishes/d562.png"
+   },
+   {
+    "recipe": "胡萝卜炖肉",
+    "page_name": "胡萝卜炖肉",
+    "icon": "dishes/d578.png"
+   },
+   {
+    "recipe": "梦幻什锦砂锅",
+    "page_name": "梦幻什锦砂锅",
+    "icon": "dishes/d539.png"
+   },
+   {
+    "recipe": "果酥烤鱼",
+    "page_name": "果酥烤鱼",
+    "icon": "dishes/d536.png"
+   },
+   {
+    "recipe": "珍稀什锦烧烤",
+    "page_name": "珍稀什锦烧烤",
+    "icon": "dishes/d561.png"
+   },
+   {
+    "recipe": "梦幻什锦烧烤",
+    "page_name": "梦幻什锦烧烤",
+    "icon": "dishes/d538.png"
+   },
+   {
+    "recipe": "珍稀什锦饮",
+    "page_name": "珍稀什锦饮品",
+    "icon": "dishes/d563.png"
+   },
+   {
+    "recipe": "绵绵麦奶",
+    "page_name": "绵绵麦奶",
+    "icon": "dishes/d576.png"
+   },
+   {
+    "recipe": "梦幻什锦饮",
+    "page_name": "梦幻什锦饮品",
+    "icon": "dishes/d540.png"
+   },
+   {
+    "recipe": "果蔬沙拉",
+    "page_name": "果蔬沙拉",
+    "icon": "dishes/d489.png"
+   },
+   {
+    "recipe": "田园蔬蓉披萨",
+    "page_name": "田园蔬荟披萨",
+    "icon": "dishes/d569.png"
+   },
+   {
+    "recipe": "番茄炸鱼披萨",
+    "page_name": "番茄炸鱼披萨",
+    "icon": "dishes/d571.png"
+   },
+   {
+    "recipe": "健康金玉沙拉",
+    "page_name": "健康金玉沙拉",
+    "icon": "dishes/d2404.png"
+   },
+   {
+    "recipe": "握鱼大手卷",
+    "page_name": "握鱼大手卷",
+    "icon": "dishes/d486.png"
+   },
+   {
+    "recipe": "晶彩蒸鱼饭",
+    "page_name": "晶彩蒸鱼饭",
+    "icon": "dishes/d488.png"
+   },
+   {
+    "recipe": "美味海风披萨",
+    "page_name": "美味海风披萨",
+    "icon": "dishes/d577.png"
+   },
+   {
+    "recipe": "茄茄擂辣饭",
+    "page_name": "茄茄擂椒饭",
+    "icon": "dishes/d579.png"
+   },
+   {
+    "recipe": "莎莎酱辣卷饼",
+    "page_name": "莎莎酱辣卷饼",
+    "icon": "dishes/d2443.png"
+   },
+   {
+    "recipe": "鱼蔬大拉面",
+    "page_name": "鱼蔬大拉面",
+    "icon": "dishes/d593.png"
+   },
+   {
+    "recipe": "恰卡贝羹",
+    "page_name": "恰卡拉卡贝羹",
+    "icon": "dishes/d2410.png"
+   },
+   {
+    "recipe": "无限卷心暖汤锅",
+    "page_name": "无限卷心暖汤锅",
+    "icon": "dishes/d2413.png"
+   },
+   {
+    "recipe": "珍蟹腌笋鲜",
+    "page_name": "珍蟹腌笃鲜",
+    "icon": "dishes/d565.png"
+   },
+   {
+    "recipe": "鲜笋鱼汤",
+    "page_name": "鲜笃鱼汤",
+    "icon": "dishes/d499.png"
+   },
+   {
+    "recipe": "番笋红茉汤",
+    "page_name": "番笋红宋汤",
+    "icon": "dishes/d570.png"
+   },
+   {
+    "recipe": "辣龙虾过海",
+    "page_name": "辣龙虾过海",
+    "icon": "dishes/d588.png"
+   },
+   {
+    "recipe": "刺锅海胆蒸蛋",
+    "page_name": "刺锅海胆蒸蛋",
+    "icon": "dishes/d482.png"
+   },
+   {
+    "recipe": "满满大烩菜",
+    "page_name": "满满大烩菜",
+    "icon": "dishes/d498.png"
+   },
+   {
+    "recipe": "梦幻锦绣香蔬宴",
+    "page_name": "梦幻锦绣香蔬宴",
+    "icon": "dishes/d494.png"
+   },
+   {
+    "recipe": "蘑菇果蔬烤串",
+    "page_name": "蕈菇果蔬串烧",
+    "icon": "dishes/d586.png"
+   },
+   {
+    "recipe": "海岸风情烤串",
+    "page_name": "海岸风情串烧",
+    "icon": "dishes/d551.png"
+   },
+   {
+    "recipe": "炙鱼烤虾贝",
+    "page_name": "炙鱼烤虾贝",
+    "icon": "dishes/d557.png"
+   },
+   {
+    "recipe": "梦幻奇迹蒜龙虾",
+    "page_name": "梦幻奇迹蒜龙虾",
+    "icon": "dishes/d541.png"
+   },
+   {
+    "recipe": "酥脆茄盒",
+    "page_name": "酥脆茄盒",
+    "icon": "dishes/d2450.png"
+   },
+   {
+    "recipe": "裹裹虾炸鱼",
+    "page_name": "裹裹虾炸鱼",
+    "icon": "dishes/d503.png"
+   },
+   {
+    "recipe": "梦幻三仙过海鱼",
+    "page_name": "梦幻三仙过海鱼",
+    "icon": "dishes/d537.png"
+   },
+   {
+    "recipe": "果味爆米花",
+    "page_name": "果味爆米花",
+    "icon": "dishes/d2414.png"
+   },
+   {
+    "recipe": "草莓奶蛋糕",
+    "page_name": "草莓奶油蛋糕",
+    "icon": "dishes/d580.png"
+   },
+   {
+    "recipe": "莓果拌拌碗",
+    "page_name": "莓果拌拌碗",
+    "icon": "dishes/d2444.png"
+   },
+   {
+    "recipe": "香米糕",
+    "page_name": "香米制糕点",
+    "icon": "dishes/d592.png"
+   },
+   {
+    "recipe": "禾夏米麦奶",
+    "page_name": "禾夏米麦奶",
+    "icon": "dishes/d573.png"
+   },
+   {
+    "recipe": "花香蜜瓜派",
+    "page_name": "花香蜜瓜派",
+    "icon": "dishes/d506.png"
+   },
+   {
+    "recipe": "蒜香流心奶面包",
+    "page_name": "蒜香流心奶油面包",
+    "icon": "dishes/d583.png"
+   },
+   {
+    "recipe": "蓝莓厚乳松饼",
+    "page_name": "蓝莓厚乳松饼",
+    "icon": "dishes/d2448.png"
+   },
+   {
+    "recipe": "塔法果一杯",
+    "page_name": "塔法果昔",
+    "icon": "dishes/d518.png"
+   },
+   {
+    "recipe": "禾夏果一杯",
+    "page_name": "禾夏果一杯",
+    "icon": "dishes/d2439.png"
+   },
+   {
+    "recipe": "禾夏果米酿",
+    "page_name": "禾夏果米酿",
+    "icon": "dishes/d572.png"
+   },
+   {
+    "recipe": "多彩萃蔬汁",
+    "page_name": "多彩萃蔬汁",
+    "icon": "dishes/d519.png"
+   },
+   {
+    "recipe": "漫香果麦奶",
+    "page_name": "漫香果麦奶",
+    "icon": "dishes/d555.png"
+   },
+   {
+    "recipe": "火龙果芒酪酪",
+    "page_name": "火龙果芒酪酪",
+    "icon": "dishes/d2431.png"
+   },
+   {
+    "recipe": "珍蔬麦饮",
+    "page_name": "珍蔬麦饮",
+    "icon": "dishes/d564.png"
+   },
+   {
+    "recipe": "甜瓜珍色花茶",
+    "page_name": "甜瓜珍色花茶",
+    "icon": "dishes/d2433.png"
+   },
+   {
+    "recipe": "莓莓花乳",
+    "page_name": "莓莓花乳",
+    "icon": "dishes/d2445.png"
+   },
+   {
+    "recipe": "年糕蔬菇面",
+    "page_name": "年糕蔬菇面",
+    "icon": "dishes/d531.png"
+   },
+   {
+    "recipe": "梦幻海胆丛林筵",
+    "page_name": "梦幻海胆丛林筵",
+    "icon": "dishes/d2422.png"
+   },
+   {
+    "recipe": "三色蔬焗饭",
+    "page_name": "三色蔬焗饭",
+    "icon": "dishes/d512.png"
+   },
+   {
+    "recipe": "外婆菜饭",
+    "page_name": "外婆菜饭",
+    "icon": "dishes/d474.png"
+   },
+   {
+    "recipe": "多果流彩拌饭",
+    "page_name": "多果流彩捞饭",
+    "icon": "dishes/d484.png"
+   },
+   {
+    "recipe": "梦幻全家福塔可",
+    "page_name": "梦幻全家福塔可",
+    "icon": "dishes/d2416.png"
+   },
+   {
+    "recipe": "梦幻卷心仙春卷",
+    "page_name": "梦幻卷心仙春卷",
+    "icon": "dishes/d2418.png"
+   },
+   {
+    "recipe": "梦幻炝爆辣鲜饭",
+    "page_name": "梦幻炝爆辣鲜饭",
+    "icon": "dishes/d2423.png"
+   },
+   {
+    "recipe": "梦幻番茄汤汁面",
+    "page_name": "梦幻番茄汤面",
+    "icon": "dishes/d543.png"
+   },
+   {
+    "recipe": "梦幻舒身沙拉",
+    "page_name": "梦幻舒身沙拉",
+    "icon": "dishes/d2426.png"
+   },
+   {
+    "recipe": "梦幻金玉满堂饭",
+    "page_name": "梦幻金玉满堂饭",
+    "icon": "dishes/d546.png"
+   },
+   {
+    "recipe": "梦幻鱼鲜寿司",
+    "page_name": "梦幻鱼鲜寿司",
+    "icon": "dishes/d547.png"
+   },
+   {
+    "recipe": "梦幻麦千层汉堡",
+    "page_name": "梦幻麦千层汉堡",
+    "icon": "dishes/d2430.png"
+   },
+   {
+    "recipe": "梦幻胡萝卜浓汤",
+    "page_name": "梦幻胡萝卜浓汤",
+    "icon": "dishes/d2425.png"
+   },
+   {
+    "recipe": "鲜风龙虾锅",
+    "page_name": "鲜风龙虾锅",
+    "icon": "dishes/d2452.png"
+   },
+   {
+    "recipe": "梦幻海贝海鲜烩",
+    "page_name": "梦幻海贝海鲜烩",
+    "icon": "dishes/d493.png"
+   },
+   {
+    "recipe": "梦幻蒜辣蟹肉煲",
+    "page_name": "梦幻蒜辣蟹肉煲",
+    "icon": "dishes/d2429.png"
+   },
+   {
+    "recipe": "梦幻海岸虾鱼筵",
+    "page_name": "梦幻海岸虾鱼筵",
+    "icon": "dishes/d492.png"
+   },
+   {
+    "recipe": "时蔬烧烤派对",
+    "page_name": "时蔬烧烤派对",
+    "icon": "dishes/d534.png"
+   },
+   {
+    "recipe": "梦幻水果烤虾拼盘",
+    "page_name": "梦幻水果烤虾拼盘",
+    "icon": "dishes/d2419.png"
+   },
+   {
+    "recipe": "梦幻茄盒丸子宴",
+    "page_name": "梦幻茄鲞丸子宴",
+    "icon": "dishes/d2427.png"
+   },
+   {
+    "recipe": "梦幻双色升鱼筵",
+    "page_name": "梦幻双色升鱼筵",
+    "icon": "dishes/d491.png"
+   },
+   {
+    "recipe": "梦幻星莓漫游派",
+    "page_name": "梦幻星莓漫游派",
+    "icon": "dishes/d542.png"
+   },
+   {
+    "recipe": "梦幻流心火蛋糕",
+    "page_name": "梦幻流心火蛋糕",
+    "icon": "dishes/d2420.png"
+   },
+   {
+    "recipe": "梦幻流心菠萝挞",
+    "page_name": "梦幻流心凤梨塔",
+    "icon": "dishes/d2421.png"
+   },
+   {
+    "recipe": "梦幻草莓奶蛋糕",
+    "page_name": "梦幻草莓奶油蛋糕",
+    "icon": "dishes/d545.png"
+   },
+   {
+    "recipe": "三色果米糕",
+    "page_name": "三色果米制糕点",
+    "icon": "dishes/d511.png"
+   },
+   {
+    "recipe": "梦幻冲击土豆派",
+    "page_name": "梦幻冲击马铃薯派",
+    "icon": "dishes/d2417.png"
+   },
+   {
+    "recipe": "树果一号派对",
+    "page_name": "树果一号派对",
+    "icon": "dishes/d2415.png"
+   },
+   {
+    "recipe": "梦幻甜瓜莓梦汁",
+    "page_name": "梦幻甜瓜莓梦汁",
+    "icon": "dishes/d2424.png"
+   },
+   {
+    "recipe": "梦幻百香溢满杯",
+    "page_name": "梦幻百香溢满杯",
+    "icon": "dishes/d544.png"
+   },
+   {
+    "recipe": "冬虫夏草煲",
+    "page_name": "冬虫夏草煲",
+    "icon": "dishes/d514.png"
+   },
+   {
+    "recipe": "卡拉红汁炖肉",
+    "page_name": "卡拉红酱炖肉",
+    "icon": "dishes/d515.png"
+   },
+   {
+    "recipe": "地三鲜",
+    "page_name": "地三鲜",
+    "icon": "dishes/d473.png"
+   },
+   {
+    "recipe": "露营方便烤鱼",
+    "page_name": "露营简易烤鱼",
+    "icon": "dishes/d590.png"
+   },
+   {
+    "recipe": "轰炸大菇肉",
+    "page_name": "轰炸大菇肉",
+    "icon": "dishes/d587.png"
+   },
+   {
+    "recipe": "云朵小饼干",
+    "page_name": "云朵小饼干",
+    "icon": "dishes/d470.png"
+   },
+   {
+    "recipe": "斑斓桃包",
+    "page_name": "斑斓桃包",
+    "icon": "dishes/d533.png"
+   },
+   {
+    "recipe": "橙香桃包",
+    "page_name": "橙香桃包",
+    "icon": "dishes/d548.png"
+   },
+   {
+    "recipe": "独角仙米面包",
+    "page_name": "独角仙米面包",
+    "icon": "dishes/d560.png"
+   },
+   {
+    "recipe": "百果甜甜圈",
+    "page_name": "百果甜甜圈",
+    "icon": "dishes/d476.png"
+   },
+   {
+    "recipe": "竹香苹果冰",
+    "page_name": "竹香苹果冰",
+    "icon": "dishes/d477.png"
+   },
+   {
+    "recipe": "红穗绛桃包",
+    "page_name": "红穗绛桃包",
+    "icon": "dishes/d574.png"
+   },
+   {
+    "recipe": "蓝莓桃包",
+    "page_name": "蓝莓桃包",
+    "icon": "dishes/d584.png"
+   },
+   {
+    "recipe": "甜饼果茶",
+    "page_name": "甜饼果茶",
+    "icon": "dishes/d568.png"
+   },
+   {
+    "recipe": "潮汐优格",
+    "page_name": "潮汐优格",
+    "icon": "dishes/d556.png"
+   },
+   {
+    "recipe": "原香醇麦蛋糕",
+    "page_name": "原香醇麦蛋糕",
+    "icon": "dishes/d516.png"
+   },
+   {
+    "recipe": "阳光菠菠蛋糕",
+    "page_name": "阳光菠菠蛋糕",
+    "icon": "dishes/d589.png"
+   },
+   {
+    "recipe": "鲜莓慕雪蛋糕",
+    "page_name": "鲜莓慕雪蛋糕",
+    "icon": "dishes/d595.png"
+   },
+   {
+    "recipe": "奇迹盛宴丰年饭",
+    "page_name": "奇迹盛宴丰年饭",
+    "icon": "dishes/d520.png"
+   },
+   {
+    "recipe": "奇迹盛宴瓦罐汤",
+    "page_name": "奇迹盛宴瓦罐汤",
+    "icon": "dishes/d525.png"
+   },
+   {
+    "recipe": "奇迹盛宴大锅炖",
+    "page_name": "奇迹盛宴大锅炖",
+    "icon": "dishes/d522.png"
+   },
+   {
+    "recipe": "奇迹盛宴极火炒",
+    "page_name": "奇迹盛宴极火炒",
+    "icon": "dishes/d523.png"
+   },
+   {
+    "recipe": "奇迹盛宴大烤串",
+    "page_name": "奇迹盛宴大串烧",
+    "icon": "dishes/d521.png"
+   },
+   {
+    "recipe": "奇迹盛宴炸串碗",
+    "page_name": "奇迹盛宴串炸碗",
+    "icon": "dishes/d524.png"
+   },
+   {
+    "recipe": "奇迹盛宴甜点塔",
+    "page_name": "奇迹盛宴甜点塔",
+    "icon": "dishes/d526.png"
+   },
+   {
+    "recipe": "奇迹盛宴畅饮桶",
+    "page_name": "奇迹盛宴畅饮桶",
+    "icon": "dishes/d527.png"
+   },
+   {
+    "recipe": "神秘的菜",
+    "page_name": "神秘的菜",
+    "icon": "dishes/d2438.png"
+   },
+   {
+    "recipe": "神秘的烘焙",
+    "page_name": "神秘的烘焙",
+    "icon": "dishes/d2436.png"
+   },
+   {
+    "recipe": "神秘的果汁",
+    "page_name": "神秘的果汁",
+    "icon": "dishes/d2435.png"
+   }
+  ]
+ },
+ "cross_check": {
+  "filtered": {
+   "source_recipes": 156,
+   "included": 136,
+   "excluded": 20,
+   "included_slots": 382,
+   "missing_in_new": [],
+   "excluded_not_special": [],
+   "slot_count_mismatch": 0
+  },
+  "extraction": {
+   "rows": 158,
+   "named": 0,
+   "covered": 0
+  },
+  "mismatches": []
+ },
+ "warnings": [],
+ "special_recipes": [
+  {
+   "name": "家常什锦砂锅",
+   "category": "简单菜谱",
+   "notes": [
+    "原料1 · 素食或荤菜均可满足",
+    "原料2 · 素食或荤菜均可满足"
+   ]
+  },
+  {
+   "name": "家常什锦烧烤",
+   "category": "简单菜谱",
+   "notes": [
+    "原料1 · 素食或荤菜均可满足",
+    "原料2 · 素食或荤菜均可满足"
+   ]
+  },
+  {
+   "name": "家常什锦饮",
+   "category": "简单菜谱",
+   "notes": [
+    "原料1 · 素食或荤菜均可满足",
+    "原料2 · 素食或荤菜均可满足"
+   ]
+  },
+  {
+   "name": "珍稀什锦砂锅",
+   "category": "简单菜谱",
+   "notes": [
+    "原料1 · 素食或荤菜均可满足",
+    "原料2 · 素食或荤菜均可满足"
+   ]
+  },
+  {
+   "name": "梦幻什锦砂锅",
+   "category": "简单菜谱",
+   "notes": [
+    "原料1 · 素食或荤菜均可满足",
+    "原料2 · 素食或荤菜均可满足"
+   ]
+  },
+  {
+   "name": "珍稀什锦烧烤",
+   "category": "简单菜谱",
+   "notes": [
+    "原料1 · 素食或荤菜均可满足",
+    "原料2 · 素食或荤菜均可满足"
+   ]
+  },
+  {
+   "name": "梦幻什锦烧烤",
+   "category": "简单菜谱",
+   "notes": [
+    "原料1 · 素食或荤菜均可满足",
+    "原料2 · 素食或荤菜均可满足"
+   ]
+  },
+  {
+   "name": "珍稀什锦饮",
+   "category": "简单菜谱",
+   "notes": [
+    "原料1 · 素食或荤菜均可满足",
+    "原料2 · 素食或荤菜均可满足"
+   ]
+  },
+  {
+   "name": "梦幻什锦饮",
+   "category": "简单菜谱",
+   "notes": [
+    "原料1 · 素食或荤菜均可满足",
+    "原料2 · 素食或荤菜均可满足"
+   ]
+  },
+  {
+   "name": "奇迹盛宴丰年饭",
+   "category": "奇迹盛宴",
+   "notes": [
+    "原料1 · 任意主食：可自由搭配"
+   ]
+  },
+  {
+   "name": "奇迹盛宴瓦罐汤",
+   "category": "奇迹盛宴",
+   "notes": [
+    "原料1 · 任意汤羹：可自由搭配"
+   ]
+  },
+  {
+   "name": "奇迹盛宴大锅炖",
+   "category": "奇迹盛宴",
+   "notes": [
+    "原料1 · 任意炖菜：可自由搭配"
+   ]
+  },
+  {
+   "name": "奇迹盛宴极火炒",
+   "category": "奇迹盛宴",
+   "notes": [
+    "原料1 · 任意炒菜：可自由搭配"
+   ]
+  },
+  {
+   "name": "奇迹盛宴大烤串",
+   "category": "奇迹盛宴",
+   "notes": [
+    "原料1 · 任意烤串：可自由搭配"
+   ]
+  },
+  {
+   "name": "奇迹盛宴炸串碗",
+   "category": "奇迹盛宴",
+   "notes": [
+    "原料1 · 任意炸物：可自由搭配"
+   ]
+  },
+  {
+   "name": "奇迹盛宴甜点塔",
+   "category": "奇迹盛宴",
+   "notes": [
+    "原料1 · 任意甜点：可自由搭配"
+   ]
+  },
+  {
+   "name": "奇迹盛宴畅饮桶",
+   "category": "奇迹盛宴",
+   "notes": [
+    "原料1 · 任意饮品：可自由搭配"
+   ]
+  },
+  {
+   "name": "神秘的菜",
+   "category": "神秘菜谱",
+   "notes": [
+    "原料1 · 配方不明：具体原料未公开"
+   ]
+  },
+  {
+   "name": "神秘的烘焙",
+   "category": "神秘菜谱",
+   "notes": [
+    "原料1 · 配方不明：具体原料未公开"
+   ]
+  },
+  {
+   "name": "神秘的果汁",
+   "category": "神秘菜谱",
+   "notes": [
+    "原料1 · 配方不明：具体原料未公开"
+   ]
+  }
+ ]
+}
