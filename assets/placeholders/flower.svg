@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7eef2"/>
+      <stop offset="1" stop-color="#ecdce4"/>
+    </linearGradient>
+    <linearGradient id="petal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7b8cf"/>
+      <stop offset="1" stop-color="#de7fa5"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <path d="M64 30c8 13 8 21 0 30-8-9-8-17 0-30zM94 48c-13 8-21 8-30 0 9-8 17-8 30 0zM91 82c-14-4-20-10-21-21 12 1 19 8 21 21zM37 82c2-13 9-20 21-21-1 11-7 17-21 21zM34 48c13-8 21-8 30 0-9 8-17 8-30 0z" fill="url(#petal)" stroke="#c9648c" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="64" cy="65" r="14" fill="#f7d46c" stroke="#c69a34" stroke-width="4"/>
+  <circle cx="60" cy="62" r="2" fill="#c69a34"/>
+  <circle cx="68" cy="62" r="2" fill="#c69a34"/>
+  <path d="M64 93c-5 8-5 15 0 22" fill="none" stroke="#6e9b64" stroke-width="5" stroke-linecap="round"/>
+  <path d="M64 103c-8-3-12-8-13-14 8 2 12 6 13 14z" fill="#78a86c"/>
+</svg>
