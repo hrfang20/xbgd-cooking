@@ -33,5 +33,7 @@ def build():
         recipe['candidates']=candidates
     (output/'catalog.json').write_text(json.dumps({'materials':materials,'recipes':recipes},ensure_ascii=False),encoding='utf-8')
     (output/'.nojekyll').touch()
+    if (ROOT/'data/encyclopedia.json').exists():
+        shutil.copy2(ROOT/'data/encyclopedia.json',output/'encyclopedia.json')
     print(f"Pages ready: {output}; {len(materials['materials'])} materials, {len(recipes['recipes'])} recipes")
 if __name__=='__main__': build()
